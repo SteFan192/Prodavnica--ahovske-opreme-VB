@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="sr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Figure</title>
+    <link rel="stylesheet" href="css/shop.css" />
+    <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
+    <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/navbar.css" />
+
+  </head>
+  <body>
+     <div class="navbar-wrapper">
+      <div class="navbar">
+        <button class="hamburger" id="hamburger">☰</button>
+
+        <div class="nav-left">
+          <a href="/sajt">Početna</a>
+          <div class="dropdown">
+            <button class="dropbtn">Proizvodi</button>
+            <div class="dropdown-content">
+              <div class="header"><h2>Proizvodi</h2></div>
+              <div class="row">
+                <div class="column">
+                  <h3>Figure</h3>
+                  <a href="/sajt/figure-drvene.html">Drvene figure</a>
+                  <a href="/sajt/figure-keramicke.html">Keramičke figure</a>
+                  <a href="/sajt/figure-staklene.html">Staklene figure</a>
+                </div>
+                <div class="column">
+                  <h3>Table</h3>
+                  <a href="/sajt/table-drvene.html">Drvene table</a>
+                  <a href="/sajt/table-keramicke.html">Keramičke table</a>
+                  <a href="/sajt/table-staklene.html">Staklene table</a>
+                </div>
+                <div class="column">
+                  <h3>Satovi</h3>
+                  <a href="/sajt/analogni-satovi.html">Analogni satovi</a>
+                  <a href="/sajt/sat-digitalni.html">Digitalni satovi</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="/sajt/kontakt.html">Kontakt</a>
+          <a href="/sajt/korpa.html">Korpa</a>
+          <a href="/sajt/onama.html">O nama</a>
+        </div>
+
+        <div class="nav-right">
+          <button id="darkModeBtn">Tema</button>
+          <img src="img/logo2.png" class="logo" alt="Logo" />
+        </div>
+      </div>
+    </div>
+    <!-- NAVBAR -->
+    <div class="shop-container">
+      <h1>Keramicke figure</h1>
+
+      <div class="product" data-name="Keramicke figure" data-price="4 000">
+        <img src="img/keramicke-figure.jpg" alt="Keramika figura" />
+        <p class="product-name">Keramicke figure</p>
+        <p class="price">Cena: 4 000 rsd</p>
+        <button class="buy-btn">Kupi</button>
+      </div>
+
+      <div id="message"></div>
+    </div>
+
+    <script src="js/dodajukorpu.js"></script>
+        <script src="js/navbar.js"></script>
+    
+    <script src="js/tema.js"></script>
+  </body>
+</html>

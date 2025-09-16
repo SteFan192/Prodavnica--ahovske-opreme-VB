@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/img/favicon.ico" />
+      <link rel="stylesheet" href="css/navbar.css" />
+
+  <title>Korpa</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/form.css" />
+  <link rel="stylesheet" href="css/navbar.css" />
+  
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+<body>
+
+     <div class="navbar-wrapper">
+      <div class="navbar">
+        <button class="hamburger" id="hamburger">☰</button>
+
+        <div class="nav-left">
+          <a href="/sajt">Početna</a>
+          <div class="dropdown">
+            <button class="dropbtn">Proizvodi</button>
+            <div class="dropdown-content">
+              <div class="header"><h2>Proizvodi</h2></div>
+              <div class="row">
+                <div class="column">
+                  <h3>Figure</h3>
+                  <a href="/sajt/figure-drvene.html">Drvene figure</a>
+                  <a href="/sajt/figure-keramicke.html">Keramičke figure</a>
+                  <a href="/sajt/figure-staklene.html">Staklene figure</a>
+                </div>
+                <div class="column">
+                  <h3>Table</h3>
+                  <a href="/sajt/table-drvene.html">Drvene table</a>
+                  <a href="/sajt/table-keramicke.html">Keramičke table</a>
+                  <a href="/sajt/table-staklene.html">Staklene table</a>
+                </div>
+                <div class="column">
+                  <h3>Satovi</h3>
+                  <a href="/sajt/analogni-satovi.html">Analogni satovi</a>
+                  <a href="/sajt/sat-digitalni.html">Digitalni satovi</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="/sajt/kontakt.html">Kontakt</a>
+          <a href="/sajt/korpa.html">Korpa</a>
+          <a href="/sajt/onama.html">O nama</a>
+        </div>
+
+        <div class="nav-right">
+          <button id="darkModeBtn">Tema</button>
+          <img src="img/logo2.png" class="logo" alt="Logo" />
+        </div>
+      </div>
+    </div>
+    <!-- NAVBAR -->
+  <div class="page-container">
+
+
+    <div class="form-box">
+      <h2>Porudzbina</h2>
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Ime i Prezime:</label>
+          <input type="text" id="name" />
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email:</label>
+          <input type="email" id="email" />
+        </div>
+
+        <div class="form-group">
+          <label for="adresa">Adresa:</label>
+          <input type="text" id="adresa" />
+        </div>
+
+        <div class="form-group">
+          <label for="telefon">Telefon:</label>
+          <input type="text" id="telefon" />
+        </div>
+
+        <div class="form-group">
+          <label for="subject">Kurirska služba</label>
+          <select id="subject">
+            <option value="">-- Izaberite --</option>
+            <option value="Post Express">Post Express</option>
+            <option value="City Express">City Express</option>
+            <option value="DHL">DHL</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Poruka:</label>
+          <textarea id="message" rows="4"></textarea>
+        </div>
+
+        <button type="submit">Pošalji</button>
+      </form>
+    </div>
+
+    <!-- Cart Preview -->
+    <div class="cart-preview" id="cartPreview">
+      <h2>Vaša Korpa</h2>
+      <div id="cartItems"></div>
+    </div>
+
+  </div>
+
+  <!-- JS -->
+  
+
+  <script src="js/korpa.js"></script>
+      <script src="js/navbar.js"></script>
+    
+    <script src="js/tema.js"></script>
+</body>
+</html>

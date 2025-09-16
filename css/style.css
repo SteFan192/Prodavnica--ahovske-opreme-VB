@@ -1,0 +1,159 @@
+
+
+body {
+  margin: 0;
+  padding: 0;
+   --check-color-a: #222;
+   --check-color-b: #DDD;
+
+   background: conic-gradient(
+      var(--check-color-a) 90deg,
+      var(--check-color-b) 90deg 180deg,
+      var(--check-color-a) 180deg 270deg,
+      var(--check-color-b) 270deg
+   );
+   z-index: -10000;
+   background-size: 4rem 4rem;
+  
+   margin: 0;
+  padding: 0;
+  transition: margin-left 0.5s;
+  
+}
+
+@keyframes glow {
+  from {
+    text-shadow: 0 0 5px rgb(255, 30, 0), 0 0 10px rgb(255, 30, 0), 0 0 20px rgb(255, 30, 0);
+  }
+  to {
+    text-shadow: 0 0 10px rgb(255, 30, 0), 0 0 20px rgb(255, 30, 0), 0 0 40px rgb(255, 30, 0);
+  }
+}
+
+.main-title {
+  text-align: center;
+  margin: 4rem 0;
+  font-size: 10rem;
+  color: rgb(8, 1, 1);
+  animation: glow 1s ease-in-out infinite alternate 
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body * {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+body.dark {
+  background-color: #121212;
+  color: #f0f0f0;
+}
+
+body.dark .form-container {
+  background-color: #1e1e1e;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+}
+
+body.dark .form-container h2 {
+  color: #fff;
+}
+
+body.dark .form-group label {
+  color: #ddd;
+}
+
+body.dark .form-group input,
+body.dark .form-group textarea,
+body.dark .form-group select {
+  background-color: #2a2a2a;
+  color: #f0f0f0;
+  border: 1px solid #555;
+}
+
+body.dark .form-group input:focus,
+body.dark .form-group textarea:focus,
+body.dark .form-group select:focus {
+  border-color: #1e90ff;
+  box-shadow: 0 0 6px rgba(30, 144, 255, 0.5);
+}
+
+body.dark button {
+  background: #1e90ff;
+  color: #fff;
+}
+
+body.dark button:hover {
+  background: #0056b3;
+}
+
+body.dark .error {
+  color: #ff6666;
+}
+
+
+body.dark {
+  background-color: #181818;
+  color: #f1f1f1;
+}
+body.dark a {
+  color: #ff6666;
+}
+body.dark .navbar {
+  background-color: #1a1a1a;
+}
+body.dark .nav-left a,
+body.dark .dropbtn {
+  color: #f1f1f1;
+}
+body.dark .nav-left a:hover,
+body.dark .dropdown:hover .dropbtn {
+  background-color: #333;
+}
+body.dark .dropdown-content {
+  background-color: #232323;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.7);
+}
+body.dark .dropdown-content .header {
+  background: #222;
+  color: #ff6666;
+}
+body.dark .column {
+  background-color: #181818;
+}
+body.dark .column a {
+  color: #ff6666;
+}
+body.dark .column a:hover {
+  background-color: #333;
+}
+body.dark .nav-right .logo {
+  filter: brightness(0.8) invert(1);
+}
+body.dark .hamburger {
+  color: #f1f1f1;
+}
+body.dark .content {
+  background-color: #181818;
+  color: #f1f1f1;
+}
+
+@media (max-width: 768px) {
+  body.dark .nav-left {
+    background-color: #232323;
+  }
+  body.dark .dropdown-content {
+    background-color: #232323;
+  }
+}
+
+
+body.dark .hero {
+  background: rgba(24,24,24,0.7);
+}
+body.dark .hero-slide {
+  filter: brightness(0.7) contrast(1.1);
+}

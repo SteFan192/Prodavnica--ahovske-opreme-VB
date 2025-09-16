@@ -1,0 +1,246 @@
+/* --- General --- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+a {
+  text-decoration: none;
+}
+
+/* --- Dark Mode --- */
+html[dark], body[dark] {
+  background-color: #181818;
+  color: #f1f1f1;
+}
+html[dark] a,
+body[dark] a {
+  color: #ff6666;
+}
+html[dark] .navbar,
+body[dark] .navbar {
+  background-color: #1a1a1a;
+}
+html[dark] .nav-left a,
+html[dark] .dropbtn,
+body[dark] .nav-left a,
+body[dark] .dropbtn {
+  color: #f1f1f1;
+}
+html[dark] .nav-left a:hover,
+html[dark] .dropdown:hover .dropbtn,
+body[dark] .nav-left a:hover,
+body[dark] .dropdown:hover .dropbtn {
+  background-color: #333;
+}
+html[dark] .dropdown-content,
+body[dark] .dropdown-content {
+  background-color: #232323;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.7);
+}
+html[dark] .dropdown-content .header,
+body[dark] .dropdown-content .header {
+  background: #222;
+  color: #ff6666;
+}
+html[dark] .column,
+body[dark] .column {
+  background-color: #181818;
+}
+html[dark] .column a,
+body[dark] .column a {
+  color: #ff6666;
+}
+html[dark] .column a:hover,
+body[dark] .column a:hover {
+  background-color: #333;
+}
+html[dark] .nav-right .logo,
+body[dark] .nav-right .logo {
+  filter: brightness(0.8) invert(1);
+}
+html[dark] .hamburger,
+body[dark] .hamburger {
+  color: #f1f1f1;
+}
+html[dark] .content,
+body[dark] .content {
+  background-color: #181818;
+  color: #f1f1f1;
+}
+
+/* --- Mobile --- */
+@media (max-width: 768px) {
+  html[dark] .nav-left,
+  body[dark] .nav-left {
+    background-color: #232323;
+  }
+  html[dark] .dropdown-content,
+  body[dark] .dropdown-content {
+    background-color: #232323;
+  }
+}
+
+/* --- Navbar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ff0000;
+  padding: 0 10px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+.nav-left a,
+.dropbtn {
+  color: white;
+  padding: 14px 16px;
+  font-size: 16px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-align: center;
+}
+
+.nav-left a:hover,
+.dropdown:hover .dropbtn {
+  background-color: red;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 600px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  top: 50px;
+  left: 0;
+  z-index: 100;
+}
+
+.dropdown-content .header {
+  background: #ddd;
+  padding: 16px;
+  color: black;
+}
+
+.row {
+  display: flex;
+}
+.column {
+  flex: 1;
+  padding: 10px;
+  background-color: #f1f1f1;
+}
+.column a {
+  color: red;
+  padding: 8px;
+  display: block;
+}
+.column a:hover {
+  background-color: #ddd;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.nav-right .logo {
+  height: 40px;
+  margin: 5px;
+}
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  color: white;
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+  .hamburger {
+    display: inline-block;
+  }
+
+  .nav-left {
+    flex-direction: column;
+    align-items: flex-start;
+    display: none;
+    width: 100%;
+    background-color: red;
+  }
+
+  .nav-left.open-mobile {
+    display: flex;
+  }
+
+  .nav-left a,
+  .dropbtn {
+    width: 100%;
+    text-align: left;
+    padding: 12px;
+    color: #fff;
+  }
+
+  .dropdown-content {
+    position: static;
+    min-width: 100%;
+    box-shadow: none;
+    display: none;
+  }
+
+  .dropdown.open .dropdown-content {
+    display: block;
+  }
+  .row {
+    flex-direction: column;
+  }
+
+  [dark] .nav-left {
+    background-color: #232323;
+  }
+  [dark] .dropdown-content {
+    background-color: #232323;
+  }
+}
+
+.content {
+  padding: 16px;
+}
+
+#darkModeBtn {
+  background: #222;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background 0.2s, color 0.2s;
+}
+
+#darkModeBtn:hover {
+  background: #444;
+  color: #ff6666;
+}
+
+body.dark #darkModeBtn {
+  background: #f1f1f1;
+  color: #181818;
+}
+
+body.dark #darkModeBtn:hover {
+  background: #ff6666;
+  color: #fff;
+}
